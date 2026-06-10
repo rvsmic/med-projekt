@@ -1,0 +1,5 @@
+numpy
+pandas
+ucimlrepo
+matplotlib
+pyclustering
